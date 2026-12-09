@@ -1,0 +1,8 @@
+modelo,representación,algoritmo,hiperparámetros,macro-F1 val,accuracy val
+TF-IDF + Regresión logística,TF-IDF,Regresión logística,"{'C': 10, 'class_weight': 'balanced'}",0.3932506065503179,0.5124035855743173
+TF-IDF + MLP (PyTorch),TF-IDF,MLP (PyTorch),"{'neuronas': 512, 'dropout': 0.6, 'ponderada': True, 'mejor_epoca': 10}",0.38957899288344416,0.5040650406504065
+Word2Vec + MLP (PyTorch),Word2Vec,MLP (PyTorch),"{'neuronas': 512, 'dropout': 0.3, 'ponderada': False, 'mejor_epoca': 11}",0.3260820228637075,0.4794663331248697
+BERT + MLP (PyTorch),BERT,MLP (PyTorch),"{'neuronas': 512, 'dropout': 0.6, 'ponderada': True, 'mejor_epoca': 20}",0.31750758629663295,0.4075463831561393
+Word2Vec + Regresión logística,Word2Vec,Regresión logística,"{'C': 0.1, 'class_weight': None}",0.3128113689947603,0.4632061705232437
+BERT + Regresión logística,BERT,Regresión logística,"{'C': 0.01, 'class_weight': None}",0.30264221199780544,0.45841150719199497
+Baseline (clase mayoritaria),-,-,-,0.0050066562481912375,0.10819262038774234
