@@ -1,0 +1,13 @@
+A,B,Δ macro-F1 (A − B),¿supera el ruido?,Δ accuracy (A − B),"¿supera ±0,02?"
+TF-IDF + Regresión logística,Word2Vec + Regresión logística,0.11017096838907708,sí,0.06148395164651943,sí
+TF-IDF + Regresión logística,BERT + Regresión logística,0.12310922639486976,sí,0.0606502709462276,sí
+Word2Vec + Regresión logística,BERT + Regresión logística,0.01293825800579268,no,-0.0008336807002918278,no
+TF-IDF + MLP (PyTorch),Word2Vec + MLP (PyTorch),0.08457917830746503,sí,0.03939141308878702,sí
+TF-IDF + MLP (PyTorch),BERT + MLP (PyTorch),0.10112740223583239,sí,0.1213005418924552,sí
+Word2Vec + MLP (PyTorch),BERT + MLP (PyTorch),0.016548223928367356,no,0.08190912880366819,sí
+TF-IDF + MLP (PyTorch),TF-IDF + Regresión logística,-0.013017246725323506,no,0.0,no
+Word2Vec + MLP (PyTorch),Word2Vec + Regresión logística,0.012574543356288548,no,0.02209253855773241,sí
+BERT + MLP (PyTorch),BERT + Regresión logística,0.008964577433713872,no,-0.0606502709462276,sí
+BERT + Fine-tuning,TF-IDF + Regresión logística,0.003577369983954082,no,0.08649437265527304,sí
+BERT + Fine-tuning,BERT + Regresión logística,0.12668659637882385,sí,0.14714464360150065,sí
+BERT + Fine-tuning,BERT + MLP (PyTorch),0.11772201894510997,sí,0.20779491454772825,sí
