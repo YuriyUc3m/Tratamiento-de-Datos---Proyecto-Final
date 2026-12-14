@@ -1,6 +1,6 @@
 # Análisis temático de proyectos de investigación H2020 (CORDIS)
 
-**Proyecto final · Procesamiento de Datos · Máster en Ingeniería de Telecomunicación**
+**Proyecto final · Tratamiento de Datos · Máster en Ingeniería de Telecomunicación**
 Autores: *Hao Zhou* · *Yuriy Alejandro Moreno*
 
 > Este README es el informe del proyecto. Todas las figuras y tablas en las que se apoya la discusión están incluidas aquí; el código completo está en `notebooks/`.
